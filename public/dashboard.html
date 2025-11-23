@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Principal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container" style="max-width: 650px;">
+        <h2>Panel de Control</h2>
+        <p>Seleccione un módulo de seguridad criptográfica</p>
+        
+        <div class="menu-grid">
+            <a href="payroll.html" class="menu-item">
+                <h3>Nómina</h3>
+                <small>Cifrado AES</small>
+            </a>
+            
+            <a href="contracts.html" class="menu-item">
+                <h3>Legal</h3>
+                <small>Firma RSA</small>
+            </a>
+            
+            <a href="hybrid.html" class="menu-item">
+                <h3>Envíos</h3>
+                <small>Híbrido</small>
+            </a>
+
+            <!-- Agregar este botón en tu dashboard -->
+            <a href="edit-payroll.html">
+                <button style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    Editar Nómina (Cifrado Híbrido)
+                </button>
+            </a>
+
+        </div>
+
+        <button onclick="logout()" class="btn-back">Cerrar Sesión</button>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - SecurePayroll</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Tarjeta de Login -->
+    <div class="container">
+        <h1>SecurePayroll</h1>
+        <p>Acceso Blindado para RRHH</p>
+        
+        <input type="text" id="u_name" placeholder="Usuario">
+        <input type="password" id="u_pass" placeholder="Contraseña">
+        
+        <button onclick="login()">Ingresar al Sistema</button>
+        
+        <div style="margin-top: 20px; text-align: center; font-size: 0.9rem;">
+            ¿No tienes cuenta? <a href="#" onclick="toggleModal()" style="color: var(--primary); font-weight: bold;">Regístrate aquí</a>
+        </div>
+    </div>
+
+    <!-- Ventana Registro -->
+    <div class="modal-overlay" id="registerModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="toggleModal()">&times;</span>
+            <h2>Nuevo Usuario</h2>
+            <p>Tus datos se guardarán con Hash (Bcrypt).</p>
+            
+            <input type="text" placeholder="Correo" oninput="document.getElementById('u_name').value = this.value">
+            <input type="password" placeholder="Contraseña" oninput="document.getElementById('u_pass').value = this.value">
+            
+            <button onclick="register()">Confirmar Registro</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        function toggleModal() {
+            document.getElementById('registerModal').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
